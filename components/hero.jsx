@@ -21,7 +21,7 @@ const HeroSection = () => {
     >
       <div className="absolute inset-0 bg-black/10 z-0" />
 
-      <div className="relative z-10 flex h-full flex-col justify-start items-center text-center px-4 pt-[15vh] sm:items-start sm:justify-end sm:text-left sm:px-6 md:px-10 lg:px-16 sm:pb-12">
+   <div className="relative z-10 flex h-full flex-col justify-start items-center text-center px-4 pt-[10vh] sm:pt-[5vh] md:pt-[8vh] sm:items-start sm:justify-start md:justify-center sm:text-left sm:px-6 md:px-10 lg:px-16 sm:pb-0">
         <div className="w-full max-w-5xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
